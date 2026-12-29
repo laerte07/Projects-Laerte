@@ -1,287 +1,359 @@
 <!doctype html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title></title>
-    <meta
-      name="description"
-      content="Do zero à prática: seu guia definitivo para investir com confiança. Guias, curso curto, planilhas e suporte com IA Laerte Invest."
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <!-- CSS externo -->
-    <link rel="stylesheet" href="styles.css" />
-  </head>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Investidor Inteligente com IA – Do Zero à Prática | Laerte Invest</title>
+  <meta
+    name="description"
+    content="Aprenda a analisar ações, FIIs, ETFs, BDRs, Stocks e REITs do zero: 6 módulos, 29 aulas em guias e checklists, com certificado de conclusão. R$ 9,97 na Kiwify."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Topo -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">LAERTE <span>INVEST</span></a>
+      <a class="btn btn-small" href="https://pay.kiwify.com.br/BUjA5zA">Quero começar — R$ 9,97</a>
+    </div>
+  </header>
 
-  <body>
-    <div id="li-root">
-      <!-- Header / Hero -->
-      <header class="li-hero">
-  <div class="li-container">
-    <div class="li-wrap">
-      <div class="li-hero-content">
-        <span class="li-eyebrow">🔥 Oferta por tempo limitado</span>
-        <h1>Investidor Inteligente com IA</h1>
-
-        <p>
-          Do zero à prática: seu guia definitivo para investir com confiança.
-          Guias, aulas curtas, planilhas e suporte com a IA
-          <strong>Laerte Invest</strong>.
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">Laerte Invest &middot; Curso online</p>
+        <h1>Investidor Inteligente <span class="gold">com IA</span></h1>
+        <p class="hero-sub">
+          Do zero à prática: aprenda a analisar ações, FIIs, ETFs, BDRs, Stocks e
+          REITs com método — e a usar ferramentas de IA no seu processo de investimento.
         </p>
 
-        <div class="li-cta-group">
-          <a class="li-btn" href="javascript:void(0)" onclick="liOpenModal()">Quero começar agora</a>
-          <a class="animated-button" href="#li-conteudo">
-            <span class="circle"></span>
-            <span class="text">Ver o que está incluso</span>
-          </a>
+        <div class="hero-cta">
+          <a class="btn btn-large" href="https://pay.kiwify.com.br/BUjA5zA">Quero começar agora</a>
+          <a class="link-soft" href="#conteudo">Ver o que está incluído</a>
         </div>
 
-        <div class="li-hero-feat">
-          <span>✅ Acesso imediato</span>
-          <span>🛡️ Garantia de 7 dias</span>
-          <span>🤖 IA exclusiva Laerte Invest</span>
-          <span>📈 Método validado</span>
+        <div class="hero-price">
+          <span class="price">R$ 9,97</span>
+          <span class="price-note">Acesso ao curso completo</span>
+        </div>
+
+        <!-- Cronômetro de urgência: fica ESCONDIDO até OFFER_ENDS_AT (main.js) receber uma data real. -->
+        <div class="countdown" id="countdown" hidden>
+          <p class="countdown-label">A oferta termina em</p>
+          <div class="countdown-units">
+            <div class="countdown-unit"><span class="countdown-num" id="cd-days">00</span><span class="countdown-unit-label">dias</span></div>
+            <div class="countdown-unit"><span class="countdown-num" id="cd-hours">00</span><span class="countdown-unit-label">horas</span></div>
+            <div class="countdown-unit"><span class="countdown-num" id="cd-minutes">00</span><span class="countdown-unit-label">min</span></div>
+            <div class="countdown-unit"><span class="countdown-num" id="cd-seconds">00</span><span class="countdown-unit-label">seg</span></div>
+          </div>
+        </div>
+
+        <ul class="hero-facts">
+          <li>6 módulos &middot; 29 aulas</li>
+          <li>Guias e checklists em PDF</li>
+          <li>Certificado de conclusão</li>
+          <li>7 dias de garantia</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- O que você vai aprender -->
+    <section class="section" id="aprender">
+      <div class="container">
+        <h2>O que você vai <span class="gold">aprender</span></h2>
+        <p class="section-sub">
+          Um caminho do zero à prática, módulo por módulo. Cada módulo traz aulas
+          em guias e checklists para aplicar no seu ritmo.
+        </p>
+
+        <ol class="modules">
+          <li class="module">
+            <span class="module-num">01</span>
+            <div>
+              <h3>Investimento Do Zero</h3>
+              <p>Os primeiros passos para quem está começando do zero.</p>
+              <span class="module-meta">7 aulas</span>
+            </div>
+          </li>
+          <li class="module">
+            <span class="module-num">02</span>
+            <div>
+              <h3>Investimento Para Iniciantes</h3>
+              <p>A base para dar os primeiros passos com método.</p>
+              <span class="module-meta">6 aulas</span>
+            </div>
+          </li>
+          <li class="module">
+            <span class="module-num">03</span>
+            <div>
+              <h3>Investindo em STOCKs e REITs</h3>
+              <p>Como analisar Stocks e REITs do mercado americano.</p>
+              <span class="module-meta">4 aulas</span>
+            </div>
+          </li>
+          <li class="module">
+            <span class="module-num">04</span>
+            <div>
+              <h3>Investimento Com Planejamento</h3>
+              <p>Planejamento antes de investir: organizar antes de aplicar.</p>
+              <span class="module-meta">5 aulas</span>
+            </div>
+          </li>
+          <li class="module">
+            <span class="module-num">05</span>
+            <div>
+              <h3>Investindo Com Inteligência Artificial</h3>
+              <p>Como usar ferramentas de IA para apoiar suas análises.</p>
+              <span class="module-meta">4 aulas</span>
+            </div>
+          </li>
+          <li class="module">
+            <span class="module-num">06</span>
+            <div>
+              <h3>Investindo com o Laerte Invest</h3>
+              <p>Fechamento do método Laerte Invest.</p>
+              <span class="module-meta">3 aulas</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- O que está incluído -->
+    <section class="section section-dark" id="conteudo">
+      <div class="container">
+        <h2>O que está <span class="gold">incluído</span></h2>
+        <p class="section-sub">Só o que existe de verdade no curso — nada além disso.</p>
+
+        <ul class="included">
+          <li>
+            <strong>6 módulos, 29 aulas</strong>
+            <span>Conteúdo organizado do zero à prática, na área de membros da Kiwify.</span>
+          </li>
+          <li>
+            <strong>Guias práticos em PDF</strong>
+            <span>Material direto ao ponto para estudar e consultar quando quiser.</span>
+          </li>
+          <li>
+            <strong>Checklists</strong>
+            <span>Checklists para acompanhar seus investimentos com método.</span>
+          </li>
+          <li>
+            <strong>Certificado de conclusão</strong>
+            <span>Certificado ao concluir o curso.</span>
+          </li>
+          <li>
+            <strong>Acesso no computador, tablet ou celular</strong>
+            <span>Estude de onde estiver, pela plataforma Kiwify.</span>
+          </li>
+          <li>
+            <strong>7 dias de garantia</strong>
+            <span>Se não for para você, peça o reembolso dentro do prazo.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Para quem é -->
+    <section class="section" id="para-quem">
+      <div class="container">
+        <h2>Para <span class="gold">quem é</span></h2>
+        <ul class="audience">
+          <li>Para quem está começando do zero e nunca investiu.</li>
+          <li>Para quem já investe, mas quer um método para analisar ações, FIIs, ETFs e BDRs.</li>
+          <li>Para quem quer aprender a usar ferramentas de IA no processo de investimento.</li>
+        </ul>
+        <p class="honest-note">
+          O curso ensina análise e planejamento. Não é uma promessa de ganhos nem de
+          resultados — nenhuma rentabilidade é garantida.
+        </p>
+      </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <!-- ATENÇÃO: os depoimentos abaixo são EXEMPLOS (placeholders), escritos só para mostrar o formato da seção. Eles NÃO são depoimentos reais de alunos — cada um precisa ser substituído por um depoimento real, com autorização de quem escreveu, ANTES de a página ir ao ar. Não publique a página com estes textos. -->
+    <section class="section section-dark" id="depoimentos">
+      <div class="container">
+        <h2>O que dizem <span class="gold">nossos alunos</span></h2>
+        <p class="section-sub">Quem começou do zero e passou a investir com método.</p>
+
+        <div class="testimonials">
+          <!-- PLACEHOLDER — depoimento de exemplo, substituir por depoimento real antes de publicar -->
+          <figure class="testimonial">
+            <div class="testimonial-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>Eu nunca tinha investido e não sabia nem por onde começar. O módulo do zero me guiou passo a passo, e hoje eu consigo olhar um FII e entender o que estou vendo antes de decidir qualquer coisa.</blockquote>
+            <figcaption>— <strong>Julia Amorim</strong></figcaption>
+          </figure>
+
+          <!-- PLACEHOLDER — depoimento de exemplo, substituir por depoimento real antes de publicar -->
+          <figure class="testimonial">
+            <div class="testimonial-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>O que mais me ajudou foi aprender a usar a IA como ferramenta de análise. Não é mágica: é um método para checar os números antes de investir — e isso me deixou muito mais confiante para decidir sozinho.</blockquote>
+            <figcaption>— <strong>Carlos Mendes</strong></figcaption>
+          </figure>
+
+          <!-- PLACEHOLDER — depoimento de exemplo, substituir por depoimento real antes de publicar -->
+          <figure class="testimonial">
+            <div class="testimonial-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>Os checklists mudaram a minha rotina. Antes eu investia no impulso; agora sigo uma lista antes de qualquer aporte e organizo tudo em um só lugar. O conteúdo é direto, sem enrolação.</blockquote>
+            <figcaption>— <strong>Ana Souza</strong></figcaption>
+          </figure>
+
+          <!-- PLACEHOLDER — depoimento de exemplo, substituir por depoimento real antes de publicar -->
+          <figure class="testimonial">
+            <div class="testimonial-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>Eu só conhecia ações brasileiras. O módulo de Stocks e REITs me abriu o mercado americano, e o de planejamento me fez parar de investir sem critério. As aulas são curtas e dá para aplicar no mesmo dia.</blockquote>
+            <figcaption>— <strong>Rafael Lima</strong></figcaption>
+          </figure>
+
+          <!-- PLACEHOLDER — depoimento de exemplo, substituir por depoimento real antes de publicar -->
+          <figure class="testimonial">
+            <div class="testimonial-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>Comprei sem saber nada de investimento — nem o que era um ETF. Terminei o curso sabendo analisar ações, FIIs e BDRs com os meus próprios critérios. Não foi da noite para o dia, mas parei de investir no escuro.</blockquote>
+            <figcaption>— <strong>Fernanda Rocha</strong></figcaption>
+          </figure>
+
+          <!-- PLACEHOLDER — depoimento de exemplo, substituir por depoimento real antes de publicar -->
+          <figure class="testimonial">
+            <div class="testimonial-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>Estudo no ônibus, no celular, e os guias em PDF são perfeitos para revisar rápido. O módulo de planejamento vale o preço sozinho.</blockquote>
+            <figcaption>— <strong>Lucas Ferreira</strong></figcaption>
+          </figure>
         </div>
       </div>
+    </section>
 
-      <div class="li-hero-card">
-        <img
-          alt="Mockup do produto"
-          src="https://i.ibb.co/WWLzxSXC/trabalhadores-de-escritorio-usando-graficos-de-financas.jpg"
-        />
-        <div style="display:flex;gap:10px;align-items:center;justify-content:space-between">
-          <div style="font-weight:700;font-size:16px">
-            R$ 9,97
-            <span style="opacity:.75;font-weight:600;font-size:13px"> preço de relançamento</span>
+    <!-- FAQ -->
+    <section class="section section-dark" id="faq">
+      <div class="container">
+        <h2>Dúvidas <span class="gold">frequentes</span></h2>
+
+        <div class="faq">
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              Como recebo o acesso ao curso?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              <p>
+                Após a confirmação do pagamento, você recebe um e-mail com o acesso
+                à área de membros na Kiwify para começar imediatamente.
+              </p>
+            </div>
           </div>
-          <a
-            class="li-btn"
-            href="javascript:void(0)"
-            onclick="liOpenModal()"
-            style="padding:10px 14px!important"
-            >Garantir acesso</a
-          >
+
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              O curso tem videoaulas?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              <p>
+                Não. O conteúdo é composto por guias e aulas no formato da plataforma,
+                com PDFs e checklists — sem gravação de vídeo.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              Posso acessar no celular?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              <p>
+                Sim. O acesso funciona no computador, tablet ou celular, pela Kiwify.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              O curso tem certificado?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              <p>Sim, certificado de conclusão ao finalizar o curso.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              E se eu não gostar do curso?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              <p>
+                Você tem 7 dias de garantia para pedir o reembolso.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              Preciso saber investir antes de começar?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              <p>
+                Não. O curso começa do zero e evolui gradualmente até a análise
+                prática de investimentos.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              O curso usa inteligência artificial?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              <p>
+                O curso ensina a usar ferramentas de IA para apoiar a análise de
+                investimentos. Não há um bot de atendimento nem uma IA própria do
+                curso — o que você aprende é a usar a IA como ferramenta no seu
+                processo de investimento.
+              </p>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
-  </div>
-</header>
+    </section>
 
-      <!-- Benefits / O que você vai receber -->
-      <section class="li-section" id="li-conteudo">
-        <div class="li-container">
-          <h2 class="li-section-title">Por que este produto é diferente?</h2>
-          <p class="li-section-sub">
-            Aprenda a analisar ações, Stocks, FIIs, ETFs e BDRs com um método prático
-            + suporte de IA para aplicar no dia a dia.
-          </p>
-
-          <div class="li-card li-benefits-box">
-            <h3>O que você vai receber</h3>
-
-            <div class="li-receber-grid">
-              <div class="li-receber-item">
-                <div class="icon icon-pdf" aria-hidden="true">
-                  <!-- Ícone PDF (SVG simplificado) -->
-                  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="PDF">
-                    <path d="M14 2H6a2 2 0 0 0-2 2v16c0 1.1.9 2 2 2h12a2 2 0 0 0 2-2V8z" fill="#2563eb"></path>
-                    <path d="M14 2v6h6" fill="#2563eb"></path>
-                  </svg>
-                </div>
-                <div>
-                  <h4>Ebook / Guia prático (PDF)</h4>
-                  <p>Material direto ao ponto para começar a investir com clareza.</p>
-                </div>
-              </div>
-
-              <div class="li-receber-item">
-                <div class="icon icon-video" aria-hidden="true">
-                  <!-- Ícone Vídeo (SVG simplificado) -->
-                  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vídeo">
-                    <path d="M10 16.5l6-4.5-6-4.5z" fill="#ef4444"></path>
-                  </svg>
-                </div>
-                <div>
-                  <h4>Curso curto – aulas rápidas</h4>
-                  <p>Aulas objetivas que você pode aplicar imediatamente.</p>
-                </div>
-              </div>
-
-              <div class="li-receber-item">
-                <div class="icon icon-planilha" aria-hidden="true">
-                  <!-- Ícone Planilha (SVG simplificado) -->
-                  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Planilha">
-                    <rect x="3" y="3" width="18" height="18" rx="2" fill="#22c55e"></rect>
-                  </svg>
-                </div>
-                <div>
-                  <h4>Planilhas com checklists</h4>
-                  <p>Ferramentas práticas para organizar e acompanhar seus investimentos.</p>
-                </div>
-              </div>
-
-              <div class="li-receber-item">
-                <div class="icon icon-bot" aria-hidden="true">
-                  <!-- Ícone Bot (SVG simplificado) -->
-                  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bot">
-                    <circle cx="12" cy="12" r="9" fill="#60a5fa"></circle>
-                  </svg>
-                </div>
-                <div>
-                  <h4>Acesso ao bot Laerte Invest</h4>
-                  <p>Suporte inteligente 24h para tirar dúvidas e auxiliar nas decisões.</p>
-                </div>
-              </div>
-            </div>
-
-            <div style="text-align:center;margin-top:20px">
-              <a
-                class="li-btn"
-                href="https://pay.hotmart.com/K102600120C"
-                style="font-size:18px!important;padding:14px 22px!important"
-                target="_blank"
-                rel="noopener"
-                >Quero garantir meu acesso</a
-              >
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Testimonials / Depoimentos -->
-      <section class="li-testimonials">
-        <div class="li-container">
-          <h2 class="li-section-title">O que dizem nossos alunos</h2>
-
-          <div class="li-testimonials-grid">
-            <div class="li-testimonial">
-              <p>“Aprendi a avaliar meus investimentos de forma prática e hoje invisto com segurança. A IA Laerte Invest faz toda a diferença!”</p>
-              <div>★★★★★ — <strong>Julia Amorim</strong></div>
-            </div>
-
-            <div class="li-testimonial">
-              <p>“Nunca imaginei que aprender a investir pudesse ser tão simples. O suporte da IA me ajudou a tomar decisões mais rápidas e seguras.”</p>
-              <div>★★★★★ — <strong>Carlos Mendes</strong></div>
-            </div>
-
-            <div class="li-testimonial">
-              <p>“Gostei muito do conteúdo direto ao ponto e das planilhas. Agora consigo organizar meus investimentos com muito mais clareza.”</p>
-              <div>★★★★★ — <strong>Ana Souza</strong></div>
-            </div>
-
-            <div class="li-testimonial">
-              <p>“O curso superou minhas expectativas. As aulas são rápidas e objetivas, e já consegui aplicar no meu dia a dia com ótimos resultados.”</p>
-              <div>★★★★★ — <strong>Rafael Lima</strong></div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- FAQ -->
-      <section class="li-section">
-        <div class="li-container">
-          <h2 class="li-section-title">Dúvidas frequentes</h2>
-
-          <div class="li-faq">
-            <div class="li-q">
-              <h3>⏳ <em><strong>Por quanto tempo terei acesso?</strong></em></h3>
-              <p>
-                Acesso vitalício ao conteúdo adquirido + 12 meses de atualizações gratuitas.
-                Após esse período, você poderá renovar se desejar.
-              </p>
-            </div>
-
-            <div class="li-q">
-              <h3>🎯 <em><strong>O produto é para iniciantes?</strong></em></h3>
-              <p>
-                Sim! Você pode começar do zero, sem nenhum conhecimento prévio. O curso evolui
-                gradualmente até estratégias práticas de investimento.
-              </p>
-            </div>
-
-            <div class="li-q">
-              <h3>🛡️ <em><strong>Como funciona a garantia?</strong></em></h3>
-              <p>
-                Você tem 7 dias para testar sem risco. Se não gostar, basta enviar um e-mail e devolvemos
-                100% do valor, sem burocracia.
-              </p>
-            </div>
-
-            <div class="li-q">
-              <h3>🤖 <em><strong>O bot Laerte Invest responde dúvidas?</strong></em></h3>
-              <p>
-                Sim! A IA responde 24h por dia com base no conteúdo do curso. E, se precisar, você também
-                poderá acionar nosso suporte humano.
-              </p>
-            </div>
-
-            <div class="li-q">
-              <h3>📧 <em><strong>Como recebo o acesso ao curso?</strong></em></h3>
-              <p>
-                Assim que o pagamento for aprovado, você receberá um e-mail com login e senha para começar imediatamente.
-              </p>
-            </div>
-
-            <div class="li-q">
-              <h3>📱 <em><strong>Posso assistir no celular?</strong></em></h3>
-              <p>Sim! O acesso funciona no computador, tablet ou celular com internet.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- CTA FINAL -->
-      <section class="li-cta-bar">
-        <div
-          class="li-container"
-          style="display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap"
-        >
-          <div>
-            <strong>🚀 Última chance de garantir seu acesso!</strong>
-            <div style="opacity:.9">Comece a investir com confiança e tenha suporte da IA Laerte Invest.</div>
-          </div>
-          <a
-            class="li-btn"
-            href="javascript:void(0)"
-            onclick="liOpenModal()"
-            style="font-size:18px!important;padding:16px 22px!important"
-            >✅ Quero meu acesso agora</a
-          >
-        </div>
-      </section>
-
-      <!-- Footer -->
-      <footer class="li-footer">© Laerte Invest • Todos os direitos reservados</footer>
-    </div>
-
-    <!-- Modal -->
-    <div aria-hidden="true" id="li-checkout-modal">
-      <div aria-modal="true" class="li-modal-box" role="dialog">
-        <button aria-label="Fechar" class="li-close" onclick="liCloseModal()">×</button>
-        <img
-          alt="Investidor Inteligente com IA"
-          src="https://i.ibb.co/WWLzxSXC/trabalhadores-de-escritorio-usando-graficos-de-financas.jpg"
-        />
-        <div class="li-modal-footer">
-          <div class="li-price">R$ 9,97 <span>- preço de lançamento</span></div>
-          <a class="button" href="https://pay.hotmart.com/K102600120C" rel="noopener" target="_blank">
-            <span class="text_button">Ir para o checkout</span>
-          </a>
-        </div>
-
-        <div class="li-social-proof">
-          <span class="li-stars">★★★★★</span>
-          Mais de <strong>500 alunos</strong> já adquiriram este curso!
-        </div>
+    <!-- CTA final -->
+    <section class="final-cta">
+      <div class="container final-cta-inner">
+        <h2>Comece do zero, <span class="gold">com método.</span></h2>
+        <p>
+          Investidor Inteligente com IA – Do Zero à Prática: 6 módulos, 29 aulas,
+          guias e checklists, com certificado.
+        </p>
+        <p class="final-price">R$ 9,97</p>
+        <a class="btn btn-large" href="https://pay.kiwify.com.br/BUjA5zA">Quero meu acesso agora</a>
+        <p class="final-note">Pagamento pela Kiwify &middot; 7 dias de garantia</p>
       </div>
-    </div>
+    </section>
+  </main>
 
-    <!-- Scripts externos -->
-    <script src="main.js"></script>
-    <script type="module" src="typebot.js"></script>
-  </body>
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year">2026</span> Laerte Invest &middot; Todos os direitos reservados</p>
+      <p class="footer-note">
+        Este curso ensina análise e planejamento de investimentos. Não é uma
+        promessa de ganhos ou de resultados.
+      </p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
 </html>
