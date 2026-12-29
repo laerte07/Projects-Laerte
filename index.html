@@ -8,19 +8,39 @@
     name="description"
     content="Aprenda a analisar ações, FIIs, ETFs, BDRs, Stocks e REITs do zero: 6 módulos, 13 aulas em guias e checklists, com certificado de conclusão. R$ 9,97 na Kiwify."
   />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="assets/Favicon.svg"
+  />
+  <link rel="icon" type="image/x-icon" href="assets/Favicon.ico" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <!-- Barra de progresso de leitura -->
+  <div class="progress-bar" aria-hidden="true"><span id="progressFill"></span></div>
+
   <!-- Topo -->
-  <header class="topbar">
+  <header class="topbar" id="topbar">
     <div class="container topbar-inner">
-      <a class="brand" href="#top">LAERTE <span>INVEST</span></a>
+      <!-- Assinatura oficial (Negativa, branca, sobre fundo escuro). No celular,
+           espaço compacto: só o símbolo L. Largura mínima da assinatura: 160 px. -->
+      <a class="brand" href="#top">
+        <img class="brand-logo" src="assets/Laerte-Invest-Negativa.svg" alt="Laerte Invest" width="172" height="40" />
+        <img class="brand-mark" src="assets/L-Branco.svg" alt="Laerte Invest" width="30" height="32" />
+      </a>
+      <nav class="topbar-nav" aria-label="Navegação da página">
+        <a href="#aprender">Conteúdo</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#para-quem">Para quem é</a>
+        <a href="#faq">Dúvidas</a>
+      </nav>
       <a class="btn btn-small" href="https://pay.kiwify.com.br/BUjA5zA">Quero começar — R$ 9,97</a>
     </div>
   </header>
@@ -28,16 +48,46 @@
   <main id="top">
     <!-- Hero -->
     <section class="hero">
+      <!-- Fundo interativo do hero (referência: landing de prop firm, adaptada p/ Ultramar):
+           feixe de luz + brilho radial no topo, poeira, marca d'água com termos reais
+           do curso e gráfico de candles tênue. Tudo decorativo (aria-hidden). -->
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-beam"></div>
+        <div class="hero-glow"></div>
+        <div class="hero-dust-wrap"><canvas class="hero-dust" id="dustCanvas"></canvas></div>
+        <svg class="hero-chart" viewBox="0 0 120 260" fill="none" aria-hidden="true">
+          <g stroke="#FFFFFF" stroke-width="1.5">
+            <line x1="14" y1="30" x2="14" y2="90" /><rect x="8" y="44" width="12" height="30" fill="#FFFFFF" stroke="none" />
+            <line x1="38" y1="70" x2="38" y2="140" /><rect x="32" y="86" width="12" height="34" />
+            <line x1="62" y1="50" x2="62" y2="120" /><rect x="56" y="66" width="12" height="28" fill="#FFFFFF" stroke="none" />
+            <line x1="86" y1="100" x2="86" y2="180" /><rect x="80" y="118" width="12" height="36" />
+            <line x1="110" y1="140" x2="110" y2="210" /><rect x="104" y="158" width="12" height="30" fill="#FFFFFF" stroke="none" />
+          </g>
+        </svg>
+        <div class="hero-watermark">
+          <span class="wm wm-1">B3</span>
+          <span class="wm wm-2">FIIs</span>
+          <span class="wm wm-3">ETFs</span>
+          <span class="wm wm-4">BDRs</span>
+          <span class="wm wm-5">CDI</span>
+          <span class="wm wm-6">Selic</span>
+          <span class="wm wm-7">12+12</span>
+          <span class="wm wm-8">17+6−4</span>
+          <span class="wm wm-9">√</span>
+          <span class="wm wm-10">13 aulas</span>
+          <span class="wm wm-11">6 módulos</span>
+        </div>
+      </div>
       <div class="container hero-inner">
         <p class="eyebrow">Laerte Invest &middot; Curso online</p>
-        <h1>Investidor Inteligente <span class="gold">com IA</span></h1>
+        <h1>Investidor Inteligente <span class="accent-mark">com IA</span></h1>
         <p class="hero-sub">
           Do zero à prática: aprenda a analisar ações, FIIs, ETFs, BDRs, Stocks e
           REITs com método — e a usar ferramentas de IA no seu processo de investimento.
         </p>
 
         <div class="hero-cta">
-          <a class="btn btn-large" href="https://pay.kiwify.com.br/BUjA5zA">Quero começar agora</a>
+          <a class="btn btn-large" href="https://pay.kiwify.com.br/BUjA5zA">Quero começar agora <span class="btn-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span></a>
           <a class="link-soft" href="#conteudo">Ver o que está incluído</a>
         </div>
 
@@ -58,96 +108,254 @@
         </div>
 
         <ul class="hero-facts">
-          <li>6 módulos &middot; 13 aulas</li>
+          <li><span class="stat-num" data-count="6">6</span> módulos &middot; <span class="stat-num" data-count="13">13</span> aulas</li>
           <li>Guias e checklists em PDF</li>
           <li>Certificado de conclusão</li>
-          <li>7 dias de garantia</li>
+          <li><span class="stat-num" data-count="7">7</span> dias de garantia</li>
         </ul>
+
+        <a class="scroll-cue" href="#numeros">Role para explorar <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <!-- Letreiro Ultramar em movimento contínuo: só informações reais do curso,
+         sem promessa de ganhos. Decorativo (aria-hidden) — o conteúdo já está na página. -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-chunk">Investidor Inteligente • Do zero à prática • 6 módulos • 13 aulas • Guias e checklists • Certificado •&nbsp;</span>
+        <span class="marquee-chunk">Investidor Inteligente • Do zero à prática • 6 módulos • 13 aulas • Guias e checklists • Certificado •&nbsp;</span>
+      </div>
+    </div>
+
+    <!-- Números gigantes (referência: grade de stats da Fxology).
+         Só números reais do curso. -->
+    <section class="stats" id="numeros">
+      <div class="container stats-inner">
+        <div class="stats-glow" aria-hidden="true"></div>
+        <ul class="stats-grid">
+          <li class="stat">
+            <span class="stat-big" data-count="6">6</span>
+            <span class="stat-label">módulos</span>
+          </li>
+          <li class="stat">
+            <span class="stat-big" data-count="13">13</span>
+            <span class="stat-label">aulas</span>
+          </li>
+          <li class="stat">
+            <span class="stat-big" data-count="7">7</span>
+            <span class="stat-label">dias de garantia</span>
+          </li>
+          <li class="stat">
+            <span class="stat-big">R$ 9,97</span>
+            <span class="stat-label">preço único</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Display gigante (referência: "Start earning" empilhado da Fxology).
+         Tipografia como gráfico: frases reais do curso, sem promessa. -->
+    <section class="display" id="display">
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span>Ações &middot; FIIs &middot; ETFs &middot; BDRs &middot; Stocks &middot; REITs &middot; CDI &middot; Selic &middot; B3 &middot; Checklists &middot; Certificado &middot;&nbsp;</span>
+          <span>Ações &middot; FIIs &middot; ETFs &middot; BDRs &middot; Stocks &middot; REITs &middot; CDI &middot; Selic &middot; B3 &middot; Checklists &middot; Certificado &middot;&nbsp;</span>
+        </div>
+      </div>
+      <div class="container display-inner">
+        <div class="display-copy">
+          <h2 class="display-title">Comece do zero, <span class="accent">com método.</span></h2>
+          <p>
+            6 módulos, 13 aulas, guias e checklists — tudo na área de membros
+            da Kiwify, para estudar no seu ritmo.
+          </p>
+          <a class="link-soft" href="#conteudo">Ver o que está incluído ↓</a>
+        </div>
+        <div class="display-type" aria-hidden="true">
+          <span class="display-line display-line-fill">DO ZERO</span>
+          <span class="display-line display-line-outline">À PRÁTICA</span>
+          <span class="display-line display-line-fill">COM MÉTODO</span>
+          <div class="display-orb"></div>
+        </div>
       </div>
     </section>
 
     <!-- O que você vai aprender -->
     <section class="section" id="aprender">
       <div class="container">
-        <h2>O que você vai <span class="gold">aprender</span></h2>
+        <h2>O que você vai <span class="accent">aprender</span></h2>
         <p class="section-sub">
           Um caminho do zero à prática, módulo por módulo. Cada módulo traz aulas
-          em guias e checklists para aplicar no seu ritmo.
+          em guias e checklists para aplicar no seu ritmo. Toque em um módulo para
+          ver as aulas.
         </p>
 
         <ol class="modules">
           <li class="module">
-            <span class="module-num">01</span>
-            <div>
-              <h3>Ações e Fundos Imobiliários na B3</h3>
-              <p>Estratégias para investir em ações e fundos imobiliários na B3.</p>
-              <ul class="module-lessons">
-                <li>Estratégias de Investimento em Fundos Imobiliários (FIIs)</li>
-                <li>Estratégias de Investimento em Ações</li>
-              </ul>
-              <span class="module-meta">2 aulas</span>
+            <button class="module-toggle" aria-expanded="true" aria-controls="lessons-1">
+              <span class="module-num">01</span>
+              <span class="module-head-text">
+                <span class="module-title">Ações e Fundos Imobiliários na B3</span>
+                <span class="module-meta">2 aulas</span>
+              </span>
+              <span class="module-chevron" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6" /></svg>
+              </span>
+            </button>
+            <div class="module-body" id="lessons-1">
+              <div class="module-body-inner">
+                <p>Estratégias para investir em ações e fundos imobiliários na B3.</p>
+                <ul class="module-lessons">
+                  <li>Estratégias de Investimento em Fundos Imobiliários (FIIs)</li>
+                  <li>Estratégias de Investimento em Ações</li>
+                </ul>
+              </div>
             </div>
           </li>
           <li class="module">
-            <span class="module-num">02</span>
-            <div>
-              <h3>ETFs e BDRs na B3</h3>
-              <p>Estratégias para investir em ETFs e BDRs na B3.</p>
-              <ul class="module-lessons">
-                <li>Estratégias de Investimento em ETFs (Exchange Traded Funds)</li>
-                <li>Estratégias de Investimento em BDRs (Brazilian Depositary Receipt)</li>
-              </ul>
-              <span class="module-meta">2 aulas</span>
+            <button class="module-toggle" aria-expanded="true" aria-controls="lessons-2">
+              <span class="module-num">02</span>
+              <span class="module-head-text">
+                <span class="module-title">ETFs e BDRs na B3</span>
+                <span class="module-meta">2 aulas</span>
+              </span>
+              <span class="module-chevron" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6" /></svg>
+              </span>
+            </button>
+            <div class="module-body" id="lessons-2">
+              <div class="module-body-inner">
+                <p>Estratégias para investir em ETFs e BDRs na B3.</p>
+                <ul class="module-lessons">
+                  <li>Estratégias de Investimento em ETFs (Exchange Traded Funds)</li>
+                  <li>Estratégias de Investimento em BDRs (Brazilian Depositary Receipt)</li>
+                </ul>
+              </div>
             </div>
           </li>
           <li class="module">
-            <span class="module-num">03</span>
-            <div>
-              <h3>Investindo em STOCKs e REITs</h3>
-              <p>Estratégias para investir em Stocks e REITs do mercado americano.</p>
-              <ul class="module-lessons">
-                <li>Estratégias de Investimento em STOCKs</li>
-                <li>Estratégias de Investimento em REITs</li>
-              </ul>
-              <span class="module-meta">2 aulas</span>
+            <button class="module-toggle" aria-expanded="true" aria-controls="lessons-3">
+              <span class="module-num">03</span>
+              <span class="module-head-text">
+                <span class="module-title">Investindo em STOCKs e REITs</span>
+                <span class="module-meta">2 aulas</span>
+              </span>
+              <span class="module-chevron" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6" /></svg>
+              </span>
+            </button>
+            <div class="module-body" id="lessons-3">
+              <div class="module-body-inner">
+                <p>Estratégias para investir em Stocks e REITs do mercado americano.</p>
+                <ul class="module-lessons">
+                  <li>Estratégias de Investimento em STOCKs</li>
+                  <li>Estratégias de Investimento em REITs</li>
+                </ul>
+              </div>
             </div>
           </li>
           <li class="module">
-            <span class="module-num">04</span>
-            <div>
-              <h3>Checklists</h3>
-              <p>Um checklist completo para organizar seus investimentos antes de cada aporte.</p>
-              <ul class="module-lessons">
-                <li>Checklist Completo do Investidor</li>
-              </ul>
-              <span class="module-meta">1 aula</span>
+            <button class="module-toggle" aria-expanded="true" aria-controls="lessons-4">
+              <span class="module-num">04</span>
+              <span class="module-head-text">
+                <span class="module-title">Checklists</span>
+                <span class="module-meta">1 aula</span>
+              </span>
+              <span class="module-chevron" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6" /></svg>
+              </span>
+            </button>
+            <div class="module-body" id="lessons-4">
+              <div class="module-body-inner">
+                <p>Um checklist completo para organizar seus investimentos antes de cada aporte.</p>
+                <ul class="module-lessons">
+                  <li>Checklist Completo do Investidor</li>
+                </ul>
+              </div>
             </div>
           </li>
           <li class="module">
-            <span class="module-num">05</span>
-            <div>
-              <h3>Otimização Tributária em Renda Variável</h3>
-              <p>Como lidar com prejuízo e otimizar tributos nos seus investimentos em renda variável.</p>
-              <ul class="module-lessons">
-                <li>Estratégia de Loss Harvesting</li>
-                <li>Realização de Prejuízo em FIIs</li>
-                <li>Realização de Prejuízo em Ações</li>
-                <li>Realização de Prejuízo em ETFs</li>
-                <li>Realização de Prejuízo em BDRs</li>
-              </ul>
-              <span class="module-meta">5 aulas</span>
+            <button class="module-toggle" aria-expanded="true" aria-controls="lessons-5">
+              <span class="module-num">05</span>
+              <span class="module-head-text">
+                <span class="module-title">Otimização Tributária em Renda Variável</span>
+                <span class="module-meta">5 aulas</span>
+              </span>
+              <span class="module-chevron" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6" /></svg>
+              </span>
+            </button>
+            <div class="module-body" id="lessons-5">
+              <div class="module-body-inner">
+                <p>Como lidar com prejuízo e otimizar tributos nos seus investimentos em renda variável.</p>
+                <ul class="module-lessons">
+                  <li>Estratégia de Loss Harvesting</li>
+                  <li>Realização de Prejuízo em FIIs</li>
+                  <li>Realização de Prejuízo em Ações</li>
+                  <li>Realização de Prejuízo em ETFs</li>
+                  <li>Realização de Prejuízo em BDRs</li>
+                </ul>
+              </div>
             </div>
           </li>
           <li class="module">
-            <span class="module-num">06</span>
-            <div>
-              <h3>IA - Laerte Invest</h3>
-              <p>Como usar a IA como apoio nas suas análises de investimento.</p>
-              <ul class="module-lessons">
-                <li>Laerte Invest - Seu consultor inteligente de investimentos</li>
-              </ul>
-              <span class="module-meta">1 aula</span>
+            <button class="module-toggle" aria-expanded="true" aria-controls="lessons-6">
+              <span class="module-num">06</span>
+              <span class="module-head-text">
+                <span class="module-title">IA - Laerte Invest</span>
+                <span class="module-meta">1 aula</span>
+              </span>
+              <span class="module-chevron" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6" /></svg>
+              </span>
+            </button>
+            <div class="module-body" id="lessons-6">
+              <div class="module-body-inner">
+                <p>Como usar a IA como apoio nas suas análises de investimento.</p>
+                <ul class="module-lessons">
+                  <li>Laerte Invest - Seu consultor inteligente de investimentos</li>
+                </ul>
+              </div>
             </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Como funciona (referência: "How does it works?" — painel visual
+         com onda aurora + passos). Só passos reais do fluxo. -->
+    <section class="section section-dark how" id="como-funciona">
+      <div class="container">
+        <h2>Como <span class="accent">funciona</span></h2>
+        <p class="section-sub">Do pagamento ao certificado, em 3 passos.</p>
+        <div class="how-visual" aria-hidden="true">
+          <div class="how-aurora"></div>
+          <div class="how-card">
+            <span class="how-card-label">Investidor Inteligente com IA</span>
+            <span class="how-card-big">6 módulos &middot; 13 aulas</span>
+            <span class="how-card-meta">Guias e checklists &middot; Certificado</span>
+            <span class="how-card-dots"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          </div>
+          <span class="how-corner how-corner-tl"></span>
+          <span class="how-corner how-corner-tr"></span>
+          <span class="how-corner how-corner-bl"></span>
+          <span class="how-corner how-corner-br"></span>
+        </div>
+        <ol class="steps">
+          <li>
+            <span class="step-num">Passo 1</span>
+            <strong>Garanta seu acesso</strong>
+            <span>Compre na Kiwify por R$ 9,97 e receba o acesso por e-mail.</span>
+          </li>
+          <li>
+            <span class="step-num">Passo 2</span>
+            <strong>Estude no seu ritmo</strong>
+            <span>Guias e checklists em PDF, no computador, tablet ou celular.</span>
+          </li>
+          <li>
+            <span class="step-num">Passo 3</span>
+            <strong>Conclua e certifique</strong>
+            <span>Termine as 13 aulas e receba o certificado de conclusão.</span>
           </li>
         </ol>
       </div>
@@ -156,31 +364,37 @@
     <!-- O que está incluído -->
     <section class="section section-dark" id="conteudo">
       <div class="container">
-        <h2>O que está <span class="gold">incluído</span></h2>
+        <h2>O que está <span class="accent">incluído</span></h2>
         <p class="section-sub">Só o que existe de verdade no curso — nada além disso.</p>
 
         <ul class="included">
           <li>
+            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M6 21V11M11 21V4M16 21v-8M21 21V9" /></svg></span>
             <strong>6 módulos, 13 aulas</strong>
             <span>Conteúdo organizado do zero à prática, na área de membros da Kiwify.</span>
           </li>
           <li>
+            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" /><path d="M14 2v6h6M9 13h6M9 17h6" /></svg></span>
             <strong>Guias práticos em PDF</strong>
             <span>Material direto ao ponto para estudar e consultar quando quiser.</span>
           </li>
           <li>
+            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01" /></svg></span>
             <strong>Checklists</strong>
             <span>Checklists para acompanhar seus investimentos com método.</span>
           </li>
           <li>
+            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6" /><path d="M15.5 13 17 22l-5-3-5 3 1.5-9" /></svg></span>
             <strong>Certificado de conclusão</strong>
             <span>Certificado ao concluir o curso.</span>
           </li>
           <li>
+            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="14" height="11" rx="2" /><rect x="17" y="9" width="5" height="10" rx="1.5" /><path d="M6 19h6" /></svg></span>
             <strong>Acesso no computador, tablet ou celular</strong>
             <span>Estude de onde estiver, pela plataforma Kiwify.</span>
           </li>
           <li>
+            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z" /><path d="m9 11.5 2 2 4-4.5" /></svg></span>
             <strong>7 dias de garantia</strong>
             <span>Se não for para você, peça o reembolso dentro do prazo.</span>
           </li>
@@ -191,7 +405,7 @@
     <!-- Para quem é -->
     <section class="section" id="para-quem">
       <div class="container">
-        <h2>Para <span class="gold">quem é</span></h2>
+        <h2>Para <span class="accent">quem é</span></h2>
         <ul class="audience">
           <li>Para quem está começando do zero e nunca investiu.</li>
           <li>Para quem já investe, mas quer um método para analisar ações, FIIs, ETFs e BDRs.</li>
@@ -204,11 +418,26 @@
       </div>
     </section>
 
+    <!-- Banda de linhas fluindo (referência: "And how it all started?" —
+         linhas de gráfico luminosas sobre grade). -->
+    <div class="flow-band" aria-hidden="true">
+      <svg class="flow-lines" viewBox="0 0 1200 420" preserveAspectRatio="none">
+        <path class="flow-line" d="M-20,300 C200,240 320,340 560,250 S900,120 1240,180" />
+        <path class="flow-line" d="M-20,340 C220,300 380,380 620,300 S940,200 1240,260" />
+        <path class="flow-line" d="M-20,220 C180,180 360,260 580,170 S920,60 1240,120" />
+      </svg>
+      <span class="flow-num flow-num-1">B3</span>
+      <span class="flow-num flow-num-2">FIIs</span>
+      <span class="flow-num flow-num-3">13 aulas</span>
+      <span class="flow-num flow-num-4">CDI</span>
+      <p class="flow-text">Do zero à prática.</p>
+    </div>
+
     <!-- Depoimentos -->
     <!-- ATENÇÃO: os depoimentos abaixo são EXEMPLOS (placeholders), escritos só para mostrar o formato da seção. Eles NÃO são depoimentos reais de alunos — cada um precisa ser substituído por um depoimento real, com autorização de quem escreveu, ANTES de a página ir ao ar. Não publique a página com estes textos. -->
     <section class="section section-dark" id="depoimentos">
       <div class="container">
-        <h2>O que dizem <span class="gold">nossos alunos</span></h2>
+        <h2>O que dizem <span class="accent">nossos alunos</span></h2>
         <p class="section-sub">Quem começou do zero e passou a investir com método.</p>
 
         <div class="testimonials">
@@ -260,7 +489,7 @@
     <!-- FAQ -->
     <section class="section section-dark" id="faq">
       <div class="container">
-        <h2>Dúvidas <span class="gold">frequentes</span></h2>
+        <h2>Dúvidas <span class="accent">frequentes</span></h2>
 
         <div class="faq">
           <div class="faq-item">
@@ -354,16 +583,19 @@
       </div>
     </section>
 
-    <!-- CTA final -->
+    <!-- CTA final (escuro, como o fechamento da referência: logo com glow,
+         mínimo, moldura blueprint). Assinatura Negativa sobre fundo escuro. -->
     <section class="final-cta">
+      <div class="final-frame" aria-hidden="true"></div>
       <div class="container final-cta-inner">
-        <h2>Comece do zero, <span class="gold">com método.</span></h2>
+        <img class="final-logo" src="assets/Laerte-Invest-Negativa.svg" alt="Laerte Invest" width="200" height="47" />
+        <h2>Comece do zero, <span class="accent">com método.</span></h2>
         <p>
           Investidor Inteligente com IA – Do Zero à Prática: 6 módulos, 13 aulas,
           guias e checklists, com certificado.
         </p>
         <p class="final-price">R$ 9,97</p>
-        <a class="btn btn-large" href="https://pay.kiwify.com.br/BUjA5zA">Quero meu acesso agora</a>
+        <a class="btn btn-large" href="https://pay.kiwify.com.br/BUjA5zA">Quero meu acesso agora <span class="btn-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span></a>
         <p class="final-note">Pagamento pela Kiwify &middot; 7 dias de garantia</p>
       </div>
     </section>
@@ -371,6 +603,8 @@
 
   <footer class="footer">
     <div class="container">
+      <!-- Assinatura Negativa sobre fundo escuro. Largura mínima: 160 px. -->
+      <img class="footer-logo" src="assets/Laerte-Invest-Negativa.svg" alt="Laerte Invest" width="180" height="42" />
       <p>&copy; <span id="year">2026</span> Laerte Invest &middot; Todos os direitos reservados</p>
       <p class="footer-note">
         Este curso ensina análise e planejamento de investimentos. Não é uma
@@ -379,6 +613,22 @@
     </div>
   </footer>
 
+  <!-- CTA flutuante: aparece ao rolar, some perto do CTA final -->
+  <div class="sticky-cta" id="stickyCta" aria-hidden="true">
+    <div class="container sticky-cta-inner">
+      <!-- Espaço compacto: símbolo L isolado -->
+      <img class="sticky-mark" src="assets/L-Branco.svg" alt="" width="26" height="28" />
+      <div class="sticky-cta-text">
+        <strong>Investidor Inteligente com IA</strong>
+        <span><b>R$ 9,97</b> &middot; 7 dias de garantia</span>
+      </div>
+      <a class="btn btn-small" href="https://pay.kiwify.com.br/BUjA5zA">Quero começar</a>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
   <script src="main.js"></script>
 </body>
 </html>
