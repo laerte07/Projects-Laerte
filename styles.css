@@ -373,6 +373,28 @@ a {
   padding: 3px 12px;
 }
 
+.module-lessons {
+  list-style: none;
+  margin-bottom: 12px;
+}
+
+.module-lessons li {
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  padding-left: 16px;
+  position: relative;
+  margin-bottom: 4px;
+}
+
+.module-lessons li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: var(--gold);
+  font-weight: 700;
+}
+
 /* ---------- Incluído ---------- */
 .included {
   list-style: none;
