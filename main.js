@@ -230,7 +230,7 @@
       );
 
     // --- Reveals ao rolar: uma entrada por tipo de elemento, não o mesmo
-    // fade em tudo (módulos sobem, depoimentos escalam, "incluído" vem da
+    // fade em tudo (módulos sobem, "incluído" vem da
     // esquerda). Só transform + opacity, uma vez cada (once: true).
     var revealEls = document.querySelectorAll(
       ".section h2, .section-sub, .module, .included li, .audience li, " +
